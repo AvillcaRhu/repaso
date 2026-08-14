@@ -1,0 +1,21 @@
+body{
+    background-color: rgb(143, 237, 143);
+}
+h1{
+    color: pink;
+}
+h2{
+    font-family: 'Times New Roman', Times, serif;
+}
+p{ 
+    background-color: white;
+}
+img{
+    width: 600px;
+    height: 600x;
+}
+.prueba{
+    background-color: rgb(56, 237, 56);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 20px;
+}
