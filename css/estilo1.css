@@ -1,17 +1,16 @@
 body{
-    background-color: rgb(143, 237, 143);
-}
-h1{
-    color: pink;
+    background-color: rgb(247, 255, 2);
 }
 h2{
     font-family: 'Times New Roman', Times, serif;
+    background-color: black;
+    color: white;
 }
 p{ 
-    background-color: white;
+    background-color: rgb(255, 0, 0);
 }
 img{
-    width: 600px;
+    width: 200px;
     height: 600x;
 }
 .prueba{
